@@ -17,7 +17,7 @@ git init
 git add .
 git commit -m "Initial commit - CodeReview Pro"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/codereview-pro.git
+git remote add origin https://github.com/khatarnaak-khiladi/codereview-pro.git
 git push -u origin main
 ```
 
